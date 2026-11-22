@@ -1,0 +1,6 @@
+tribev2 @ git+https://github.com/facebookresearch/tribev2.git
+torchaudio>=2.5.1,<2.7  # must match the torch version that tribev2 pins
+numpy
+pandas
+matplotlib
+pytest
