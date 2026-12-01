@@ -2,6 +2,8 @@
 
 Which elements of a street drive the most brain response.
 
+![Predicted brain response, street view, live share of view and scene labels for one city walk](docs/preview.gif)
+
 A street video goes through Meta's TRIBE v2, which predicts the fMRI response of an average viewer for every second. The same video is labeled frame by frame with the share of view of each class (tree leaves, cars, pedestrians, building facade and so on). A linear model then ranks the classes by how much predicted cortical signal each one explains.
 
 ## Quick start on Colab
